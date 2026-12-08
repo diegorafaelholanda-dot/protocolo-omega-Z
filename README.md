@@ -5,6 +5,7 @@ Jogo educativo de sobrevivência em pixel art sobre **Permutações** (Matemáti
 🎮 **Jogue agora:** [COLE AQUI O LINK DO GITHUB PAGES]
 
 ## 📖 História
+- Premissa inspirada em Resident Evil
 
 Ano 2031. Você é o **Dr. Aris**, pesquisador do Laboratório Ômega. Um vírus escapou da Câmara 7 e transformou toda a equipe em zumbis. O antídoto só pode ser sintetizado reiniciando **5 terminais**, cada um trancado por um cadeado numérico: o número de permutações possíveis de amostras, senhas e pessoas. Ative todos os terminais e fuja pela saída!
 
